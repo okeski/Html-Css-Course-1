@@ -1,0 +1,11 @@
+.see{
+   display: block;
+}
+.bad{
+   width: 300px;
+   display: block;
+}
+.title{
+     width: 300px;
+     font-weight: bold;
+}

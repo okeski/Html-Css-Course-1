@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            var x = document.getElementById("demo")
+            function getLocation()
+            {
+               if (navigator.geolocation)
+               {navigator.geolocation.getCurrentPosition(showposition);}
+               else  {x.innerHTML = "Getlocation is not supported by this browser.";}
+            } 
+            function showPosition(position)
+            {
+                x.innerHTML = "Latitude:" + position.coords.latiude +
+                "<br>longitude:" + position.coords.longitude;
+            }
+        </script>
+    </body>
+</html>

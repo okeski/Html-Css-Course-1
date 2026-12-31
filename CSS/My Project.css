@@ -1,0 +1,149 @@
+.header{
+    height: 55px; 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white ;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(229, 223, 223);
+}
+
+.side-bar{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 55px;
+    background-color: white;
+    width: 70px;
+}
+.left{
+    display: flex;
+    align-items: center;
+}
+.hamburger{   
+    height: 24px; 
+    margin-left: 24px;
+    margin-right: 24px;
+}  
+
+.y-logo{
+    height: 20px;
+}
+ 
+.middle{
+    flex: 1;
+    max-width: 500px;
+    margin-left: 70px;
+    margin-right: 35px;
+    display: flex;
+    align-items: center;
+}
+.search{
+    height: 40px;
+    width: 66px;
+    background-color: rgb(240, 240, 240);
+    border: 1px solid rgb(192, 192, 192); 
+    margin-left: -1px;
+    margin-right: 10px;
+    
+}
+.s-icon{ 
+    height: 25px; 
+    margin-top: 4px;
+;
+}
+.v-search{
+    height: 40px;
+    width: 40px; 
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(245, 245, 245);
+}
+.v-icon{
+    height: 24px;
+    margin-top: 4px;
+    
+}
+.bar{   
+    flex: 1;
+    height: 36px;
+    padding-left: 10px;
+    font-size: 16px;
+    border: 1px solid rgb(192, 192, 192);
+    border-radius: 2px;
+    box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+    width: 0;
+}
+.bar::placeholder {
+    font-family: roboto, arial;
+    font-size: 16px;
+}
+.right{
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.upload{
+    height: 24px;
+}
+.y-tubeapps{
+    height: 24px;
+    
+}
+
+.user-pic{
+    height: 32px;
+    border-radius: 16px;
+}
+
+.notification{
+    height: 24px;
+}
+
+.container-z{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 40px;
+}
+.container{
+      width: 100%; 
+      margin-right: 10px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+.a{
+    width: 100%;
+    height: 300px;
+ } 
+.b{ 
+    width: 100%;
+    margin-top: 0;
+ }
+.c{
+    font-weight: bold; 
+ }
+ .d{
+    width: 30px;
+    border-radius: 30px; 
+ }
+.z{
+    margin-top: 6px;
+ }
+ body{
+    margin: 0;
+    padding-top: 75px;
+    padding-left: 80px;
+ }

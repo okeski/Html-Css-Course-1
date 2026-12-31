@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Flex Box</title>
+        <style>
+            body{
+                padding-bottom: 1000px;
+            }
+
+            .container{
+                display: flex;
+                flex-direction: row;
+                margin-bottom: 20px;
+            }
+            .container-1{
+                display: flex;
+                flex-direction: row;
+                height: 50px;
+                border: 1px solid gray;
+                justify-content: space-between;
+                align-items: center;
+            }
+            .a{
+                background-color: aqua;
+                width: 75px;
+            }     
+            .b{
+                background-color: rgb(101, 185, 101);
+                width: 100px;
+                
+             }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="a">div 1</div>
+            <div class="b">div 2</div>
+            <div class="a">div 3</div>
+        </div>
+        <div class="container">
+            <div class="a">div 1</div>
+            <div class="b">div 2</div>
+            <div class="a">div 3</div>
+        </div>
+        <div class="container-1">
+            <div class="a">1</div>
+            <div class="b">2</div>
+            <div class="a">3</div>
+        </div>
+    </body>
+</html>

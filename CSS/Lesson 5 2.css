@@ -1,0 +1,33 @@
+p{
+    font-family: arial;
+    margin-top: 0;
+    margin-bottom: 0;
+    
+}
+
+.deal{
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.day{
+    color: red;
+    font-style: italic;
+    font-size: 27px;
+    margin-bottom: 30px;
+
+}
+.shop{
+    font-weight: bold;
+    font-size: 36px;
+    margin-bottom: 20px;  
+}
+.apple{
+    text-align: center;
+}
+.Learn{
+    text-align: center;
+    padding-top: 20px;
+    color: blue;
+}

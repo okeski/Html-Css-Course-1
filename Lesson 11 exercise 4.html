@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> GRid Exercise 11d</title>
+        <style>
+            .container{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                column-gap: 10px;
+                
+            }
+            .container-z{
+                width: 100%;
+                border: 0px solid gray;
+                box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.15);
+                
+            }
+            .grid{
+                display: grid;
+                grid-template-columns: 50px 1fr;
+                margin-top: 5px;
+                align-items: center;
+                margin-left: 3px;
+            }
+            .a{
+                width: 100%;
+                margin-bottom: 5px ;
+            
+            }
+            .b{
+                font-weight: bold;
+                margin-top: 0;
+                margin-bottom: 0;
+                margin-left: 3px;
+            }
+            .c{
+                width: 35px;
+                border-radius: 80px;
+            }
+            .d{
+                color: gray;
+            }
+            .e{
+                background-color: rgb(69, 137, 201);
+                border: 0;
+                color: white;
+                padding-left: 10px;
+                padding-right: 10px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                border-radius: 3px;
+                cursor: pointer;
+                margin-bottom: 3px;
+                margin-left: 3px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="container-z">
+                <div><img class="a" src="image/Bad.jpg"></div>
+                <div><p class="b">Oliver</p></div>
+                <div class="grid">
+                    <div><img class="c" src="image/Fela.jpg"></div>
+                    <div><p class="d">2 mutual friends</p></div>
+                </div>
+                <div><button class="e">Add Friend</button></div>
+            </div>
+            <div class="container-z">
+                <div><img class="a" src="image/Girl.jpg"></div>
+                <div><p class="b">Mimi</p></div>
+                <div class="grid">
+                    <div><img class="c" src="image/Head.jpg"></div>
+                    <div><p class="d">3 mutual friends</p></div>
+                </div>
+                <div><button class="e">Add Friend</button></div>
+            </div>
+            <div class="container-z">
+                <div><img class="a" src="image/Money.jpg"></div>
+                <div><p class="b">Rex</p></div>
+                <div class="grid">
+                    <div><img class="c" src="image/Mask.jpg"></div>
+                    <div><p class="d">4 mutual friends</p></div>
+                </div>
+                <div><button class="e">Add Friend</button></div>
+            </div>
+        </div>
+    </body>
+</html>

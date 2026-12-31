@@ -1,0 +1,33 @@
+
+.a{
+    display: block;
+    margin-bottom: 5px;
+}
+.b{
+    width: 200px;
+    display: inline-block;
+    vertical-align: middle;
+}
+.c,
+.d
+{
+  display: inline-block;
+  cursor: pointer;
+}
+.image{
+    width: 200px;
+    margin-left: 200px;
+    display: block;
+}
+.bar{
+    padding-left: 10px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 100px;
+    border: 0;
+    border-radius: 15px;
+    margin-left: 80px;
+    margin-top: 5px;
+    width: 300px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
+}

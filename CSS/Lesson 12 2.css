@@ -1,0 +1,21 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+    justify-content: space-between;
+}
+button{
+    background-color: rgb(58, 132, 206);
+    color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 13px;
+    padding-right: 13px;
+    border: 0;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.a{
+    font-weight: 75px;
+    font-family:  Arial;
+}

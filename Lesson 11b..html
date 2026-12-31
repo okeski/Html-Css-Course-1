@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Making grids</title>
+        <style>
+            .container{
+                display: grid;
+                grid-template-columns: 100px 100px 100px;
+                margin-top: 5px;
+                margin-bottom: 9px;
+            }
+            .container1{
+                display: grid;
+                grid-template-columns: 100px 1fr;
+                margin-top: 5px;
+            }
+            .container2{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                margin-top: 5px;
+                height: 300px;
+                row-gap: 5px;
+                column-gap: 5px;
+                 
+            }
+            .a{
+                background-color: blueviolet;
+            }
+            .b{
+                background-color: pink;
+            }
+        </style>
+    </head>
+    <body style="padding-bottom: 800px;">
+        <div class="container">
+            <div class="a">Div 1</div>
+            <div class="b">Div 2</div>
+            <div class="a">Div 3</div>
+        </div>
+        <div class="container">
+            <div class="a">Div 1</div>
+            <div class="b">Div 2</div>
+            <div class="a">Div 3</div>
+        </div>
+        <div class="container1">
+            <div class="a"> text</div>
+            <div class="b"> fr</div>
+        </div>
+        <div class="container2">
+            <div class="a"> text</div>
+            <div class="b"> fr</div>
+            <div class="a"> text</div>
+        </div>
+        <div class="container2">
+            <div class="a"> text</div>
+            <div class="b"> fr</div>
+            <div class="a"> text</div>
+            <div class="b"> fr</div>
+            <div class="a"> text</div>
+            <div class="b"> fr</div>
+        </div>
+    </body>
+</html>

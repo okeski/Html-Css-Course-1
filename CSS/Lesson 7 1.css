@@ -1,0 +1,14 @@
+.a{
+    height: 300px; 
+    width: 300px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 15px;
+ }
+ .ab{
+     height: 200px;
+     width: 200px;
+     border-style: solid;
+     border-radius: 100px;
+ }

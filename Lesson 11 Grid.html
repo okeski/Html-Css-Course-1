@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Nested Layout Technique(Grid)</title>
+        <style>
+            .container-z{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                column-gap: 16px;
+                row-gap: 40px;
+            }
+            .container{
+                  width: 100%; 
+                  margin-right: 10px;
+            }
+            .grid{
+                display: grid;
+                grid-template-columns: 50px 1fr;
+            }
+            .a{
+                width: 100%;
+                height: 300px;
+             } 
+            .b{ 
+                width: 100%;
+                margin-top: 0;
+             }
+            .c{
+                font-weight: bold; 
+             }
+             .d{
+                width: 30px;
+                border-radius: 30px;
+                
+             }
+            .z{
+                margin-top: 6px;
+             }
+        </style>
+    </head>
+    <body>
+        <div class="container-z">
+            <div class="container">
+                <div><img class="a" src="image/Girl.jpg"></div>
+                <div class="grid">
+                    <div class="z"><img class="d" src="image/P advice.jpg"></div>
+                    <div class="z"><p class="b">Talking Tech and AI with Google CEO
+                        Sundar Pichai!</p>
+                     <p class="c">Marques Brownlee</p>
+                     <p>3.4M views  &#183; 6 months ago</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div><img class="a" src="image/Money.jpg"></div>
+                <div class="grid">
+                    <div class="z"><img class="d" src="image/Spartan.jpg"></div>
+                    <div class="z"><p class="b">Talking Money with Okeski</p>
+                     <p class="c">Okeski Cicci</p>
+                     <p>16M views &#183; 2years ago</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div><img class="a" src="image/Campaign.jpg"></div>
+                <div class="grid">
+                    <div class="z"><img class="d" src="image/Fela.jpg"></div>
+                    <div class="z"><p class="b">Vote Wisely!</p>
+                     <p class="c">Obidients</p>
+                     <p>7.4M views  &#183; 3months ago</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div><img class="a" src="image/House.jpg"></div>
+                <div class="grid">
+                    <div class="z"><img class="d" src="image/Head.jpg"></div>
+                    <div class="z"><p class="b">Real Estate opportunity</p>
+                     <p class="c"> Da Vicci</p>
+                     <p>16M views  &#183; 2 years ago</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div><img class="a" src="image/Rosary.jpg"></div>
+                <div class="grid">
+                    <div class="z"><img class="d" src="image/Mask.jpg"></div>
+                    <div class="z"><p class="b">August Devotional!</p>
+                     <p class="c">Marie Kingston</p>
+                     <p>3.4M views  &#183; 2months ago</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div><img class="a" src="image/Smoke.jpg"></div>
+                <div class="grid">
+                    <div class="z"><img class="d" src="image/Zoro.jpg"></div>
+                    <div class="z"><p class="b">Smoke Some Weed</p>
+                     <p class="c">Marcus Angee</p>
+                     <p>6M views  &#183; 1 year ago</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </body>
+</html>

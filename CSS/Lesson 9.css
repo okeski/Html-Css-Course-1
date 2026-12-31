@@ -1,0 +1,17 @@
+
+             .bar{
+                  display: block;
+                  
+             }  
+             .title{
+                width: 250px;
+             } 
+             .img{
+                width: 250px;
+             }
+             .details{
+                  width: 250px;
+                  display: inline-block;
+                  margin-right: 15px;
+             }
+

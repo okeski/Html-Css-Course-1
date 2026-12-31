@@ -1,0 +1,60 @@
+
+                div{font-family: arial;}
+                .container  {
+                    display: flex;
+                    flex-direction: row;
+                    width: 420px;
+                    margin-top: 10px;
+                    margin-left: 20px;
+                }
+                .profile-pic-col{
+                    margin-right: 10px;
+                }
+                .img{
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 25px;
+                }
+                .tweet-col{
+                    flex: 1;
+                }
+                .tweet-header{
+                    display: flex;
+                    flex-direction: row;
+                    margin-bottom: 5px;
+                }
+                .a{
+                    font-weight: bold;
+                    margin-right: 5px;
+                }
+                .b{
+                    color: rgb(120, 120, 120);
+                }
+                .content{
+                    line-height: 20px;
+                    margin-bottom: 15px;
+                }
+                .vid-prev{
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    border: 1px solid rgb(200, 200, 200);
+                    border-radius: 15px;
+                    overflow: hidden;
+                }
+                .thumbnail-col{
+                    width: 100px;
+                    height: 100px;
+                    background-color: rgb(220, 220, 220);
+                    margin-right: 10px;
+                }
+                .vid-info-col{
+                    flex: 1;
+                }
+                .vid-website{
+                    color: rgb(111, 111, 111);
+                    margin-bottom: 3px;
+                }
+                .vid-title{
+                    line-height: 22px;
+                }
